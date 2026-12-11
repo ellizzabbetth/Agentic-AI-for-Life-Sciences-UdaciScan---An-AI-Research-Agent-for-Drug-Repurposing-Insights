@@ -1,0 +1,72 @@
+{
+  "disease": "NASH",
+  "date_run": "2026-12-11",
+  "method_summary": "Retrieved abstracts from a local PubMed vector store, fetched live PubMed records when retrieval confidence fell below tau, reranked, extracted candidates with an LLM under PMID and entity validation, then scored them deterministically (tier, model x outcome, mechanism, volume, confidence).",
+  "candidates": [
+    {
+      "drug_name": "Disulfiram",
+      "mechanism_hypothesis": "Disulfiram ameliorates NASH by modulating gut microbiota and bile acid metabolism.",
+      "rationale": "NASH is linked with the gut-liver axis, and DSF's effects are dependent on gut microbiota.",
+      "evidence_level": "preclinical",
+      "score": 0.21336,
+      "citations": [
+        {
+          "pmid": "36369291",
+          "title": "Disulfiram ameliorates nonalcoholic steatohepatitis by modulating the gut microbiota and bile acid metabolism.",
+          "year": 2022,
+          "snippet": "Disulfiram ameliorates nonalcoholic steatohepatitis by modulating the gut microbiota and bile acid metabolism.  Nonalcoholic steatohepatitis (NASH) has been linked with the gut-liver axis. Here, we investigate the potential for repurposing ",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36369291/"
+        }
+      ]
+    },
+    {
+      "drug_name": "Niclosamide ethanolamine",
+      "mechanism_hypothesis": "Niclosamide ethanolamine has potential therapeutic effects for NASH.",
+      "rationale": "It is used for clinical applications.",
+      "evidence_level": "preclinical",
+      "score": 0.21336,
+      "citations": [
+        {
+          "pmid": "31035006",
+          "title": "Repositioning of niclosamide ethanolamine (NEN), an anthelmintic drug, for the treatment of lipotoxicity.",
+          "year": 2019,
+          "snippet": "Repositioning of niclosamide ethanolamine (NEN), an anthelmintic drug, for the treatment of lipotoxicity.  Nonalcoholic steatohepatitis (NASH) is a common liver disease associated with metabolic disorders, including obesity and type 2 diabe",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31035006/"
+        }
+      ]
+    },
+    {
+      "drug_name": "KRX-104130",
+      "mechanism_hypothesis": "KRX-104130 may exert its effects by antagonizing MCHR1, leading to reduced hepatic lipid accumulation and liver injury.",
+      "rationale": "The protective effect observed suggests KRX-104130 could be a promising therapeutic option for NASH.",
+      "evidence_level": "preclinical",
+      "score": 0.16336,
+      "citations": [
+        {
+          "pmid": "35409167",
+          "title": "PubMed record 35409167",
+          "year": 2022,
+          "snippet": " administration of KRX-104130 showed a protective effect by reducing hepatic lipid accumulation, liver injury, and histopathological changes, indicating a promising prospect for the therapeutic effect of NASH as a new indication for MCHR1 a",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35409167/"
+        }
+      ]
+    },
+    {
+      "drug_name": "Denosumab",
+      "mechanism_hypothesis": "Denosumab inhibits RANKL, which may play a role in the pathogenesis of NASH.",
+      "rationale": "There is a need for approved treatments for NASH, and repurposing existing medications like Denosumab could provide a solution.",
+      "evidence_level": "preclinical",
+      "score": 0.15336,
+      "citations": [
+        {
+          "pmid": "33208241",
+          "title": "Treatment of nonalcoholic fatty liver disease with an anti-osteoporotic medication: A hypothesis on drug repurposing.",
+          "year": 2020,
+          "snippet": "Treatment of nonalcoholic fatty liver disease with an anti-osteoporotic medication: A hypothesis on drug repurposing.  Nonalcoholic fatty liver disease (NAFLD) is a disease of high prevalence without any approved treatment. Nonalcoholic ste",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33208241/"
+        }
+      ]
+    }
+  ],
+  "limitations": "Research hypotheses only, not medical advice; consult qualified clinicians. Evidence comes from abstracts, not full texts. Evidence tiers and context labels are LLM-extracted and may be wrong. Scores use heuristic weights from config.yaml and do not establish efficacy or safety."
+}

@@ -1,5 +1,6 @@
-pharmascan:
-  email: "student@udacity.com" # your email address (needed as identifier for NCBI Entrez queries)
+udaciscan:
+  # TODO(Part 2): put YOUR email here (identifier for the NCBI Entrez / unpaywall APIs; you will not be spammed)
+  email: "ellizzabbetth@gmail.com"
 
   # --- Core agent settings ---
   chroma_path: "data/chroma"
@@ -7,7 +8,9 @@ pharmascan:
   model:       "gpt-4o-mini"
   embed_model: "text-embedding-3-small"
   k: 12                 # top-k retrieval from Chroma after reranking
-  tau: 0.66             # confidence threshold to trigger live PubMed fetch
+  # TODO(Part 2): set tau from estimate_tau() and justify the value in REPORT.md.
+  #               Run `python retrieval_tools.py` to get a suggested threshold.
+  tau: 0.659             # confidence threshold to trigger live PubMed fetch (below tau => fall back)
   max_attempts: 1       # live-retrieval retries
   live_fetch_n: 25      # how many PubMed records to pull when fetching live
 

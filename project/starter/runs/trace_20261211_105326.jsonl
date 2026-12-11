@@ -1,0 +1,8 @@
+{"i": 1, "ts": "2026-12-11T10:53:13", "step": "retrieve", "k": 12, "docs": 12, "seconds": 0.491}
+{"i": 2, "ts": "2026-12-11T10:53:13", "step": "evaluate", "confidence": 0.6928, "tau": 0.659, "below_tau": false, "seconds": 0.0}
+{"i": 3, "ts": "2026-12-11T10:53:14", "step": "rerank", "docs_in": 12, "docs_out": 12, "allowed_pmids": 10, "seconds": 1.032}
+{"i": 4, "ts": "2026-12-11T10:53:20", "step": "extract", "candidates": 4, "names": ["Denosumab", "Disulfiram", "KRX-104130", "Niclosamide ethanolamine"], "seconds": 6.215}
+{"i": 5, "ts": "2026-12-11T10:53:20", "step": "score", "scored": 4, "selected": 4, "ranking": [{"drug": "Disulfiram", "score": 0.21336}, {"drug": "Niclosamide ethanolamine", "score": 0.21336}, {"drug": "KRX-104130", "score": 0.16336}, {"drug": "Denosumab", "score": 0.15336}]}
+{"i": 6, "ts": "2026-12-11T10:53:26", "step": "build_brief", "candidates": 4, "dropped": []}
+{"i": 7, "ts": "2026-12-11T10:53:26", "step": "citation_guardrail", "verified": 4, "rejected": 0, "rejected_pmids": []}
+{"i": 8, "ts": "2026-12-11T10:53:26", "step": "save", "json": "outputs/brief_NASH.json", "markdown": "outputs/brief_NASH.md"}

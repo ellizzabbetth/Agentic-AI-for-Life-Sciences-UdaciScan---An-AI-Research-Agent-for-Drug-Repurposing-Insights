@@ -1,9 +1,8 @@
 from config import load_settings
 settings = load_settings()
 
-import sys
-sys.path.append("/workspace/code") # set this to the path containing the "ls_action_space" package
-
+# ls_action_space ships inside this starter, so it imports directly.
+# (If you instead use a shared copy elsewhere, add its parent dir to sys.path.)
 from ls_action_space.action_space import query_pubmed, extract_pdf_content
 
 if __name__ == "__main__":

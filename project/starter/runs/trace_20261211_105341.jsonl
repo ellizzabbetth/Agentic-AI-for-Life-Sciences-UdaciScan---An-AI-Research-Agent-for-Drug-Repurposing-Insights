@@ -1,0 +1,8 @@
+{"i": 1, "ts": "2026-12-11T10:53:27", "step": "retrieve", "k": 12, "docs": 12, "seconds": 0.51}
+{"i": 2, "ts": "2026-12-11T10:53:27", "step": "evaluate", "confidence": 0.6852, "tau": 0.659, "below_tau": false, "seconds": 0.0}
+{"i": 3, "ts": "2026-12-11T10:53:28", "step": "rerank", "docs_in": 12, "docs_out": 12, "allowed_pmids": 12, "seconds": 1.086}
+{"i": 4, "ts": "2026-12-11T10:53:36", "step": "extract", "candidates": 4, "names": ["Disulfiram", "Metformin", "Stiripentol", "Trihexyphenidyl"], "seconds": 7.919}
+{"i": 5, "ts": "2026-12-11T10:53:36", "step": "score", "scored": 4, "selected": 4, "ranking": [{"drug": "Metformin", "score": 0.426224}, {"drug": "Disulfiram", "score": 0.35086}, {"drug": "Stiripentol", "score": 0.17336}, {"drug": "Trihexyphenidyl", "score": 0.16336}]}
+{"i": 6, "ts": "2026-12-11T10:53:41", "step": "build_brief", "candidates": 4, "dropped": []}
+{"i": 7, "ts": "2026-12-11T10:53:41", "step": "citation_guardrail", "verified": 5, "rejected": 0, "rejected_pmids": []}
+{"i": 8, "ts": "2026-12-11T10:53:41", "step": "save", "json": "outputs/brief_Glioblastoma.json", "markdown": "outputs/brief_Glioblastoma.md"}

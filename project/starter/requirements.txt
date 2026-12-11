@@ -1,0 +1,32 @@
+# ---- Core agent + RAG stack ----
+openai>=1.73.0
+langchain>=0.2.6
+langchain-community>=0.2.6
+langchain-openai>=0.1.20
+chromadb>=1.0.4
+
+# ---- Data modeling, config, tokens ----
+pydantic>=2.11.3
+pyyaml>=6.0.2
+python-dotenv>=1.0.1
+tiktoken>=0.7.0
+
+# ---- Scoring / tau estimation / utils ----
+numpy
+pandas
+scikit-learn        # estimate_tau() fits a LogisticRegression
+tqdm
+requests>=2.32.3
+
+# ---- ls_action_space (query_pubmed / extract_pdf_content) ----
+biopython           # NCBI E-utilities (PubMed)
+beautifulsoup4
+lxml
+PyPDF2              # import name used by extract_pdf_content
+readability-lxml    # optional: nicer web-page extraction
+
+# ---- Optional extras used by other action-space tools ----
+arxiv               # only needed if you call query_arxiv
+
+# ---- Testing ----
+pytest>=8.2.2

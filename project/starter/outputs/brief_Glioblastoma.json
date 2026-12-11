@@ -1,0 +1,79 @@
+{
+  "disease": "Glioblastoma",
+  "date_run": "2026-12-11",
+  "method_summary": "Retrieved abstracts from a local PubMed vector store, fetched live PubMed records when retrieval confidence fell below tau, reranked, extracted candidates with an LLM under PMID and entity validation, then scored them deterministically (tier, model x outcome, mechanism, volume, confidence).",
+  "candidates": [
+    {
+      "drug_name": "Metformin",
+      "mechanism_hypothesis": "Metformin may exert anti-angiogenic effects in glioblastoma, targeting aberrant angiogenesis associated with tumor growth.",
+      "rationale": "The combination of metformin with standard therapy shows notable improvements in glioblastoma treatment outcomes.",
+      "evidence_level": "phase-2",
+      "score": 0.426224,
+      "citations": [
+        {
+          "pmid": "38891882",
+          "title": "Advances in Anti-Cancer Drug Development: Metformin as Anti-Angiogenic Supplemental Treatment for Glioblastoma.",
+          "year": 2024,
+          "snippet": "Advances in Anti-Cancer Drug Development: Metformin as Anti-Angiogenic Supplemental Treatment for Glioblastoma.  According to the WHO 2016 classification, glioblastoma is the most prevalent primary tumor in the adult central nervous system ",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38891882/"
+        },
+        {
+          "pmid": "38914751",
+          "title": "Role of renin angiotensin system inhibitors and metformin in Glioblastoma Therapy: a review.",
+          "year": 2024,
+          "snippet": "Role of renin angiotensin system inhibitors and metformin in Glioblastoma Therapy: a review.  Glioblastoma multiforme (GBM) is a highly aggressive and incurable disease accounting for about 10,000 deaths in the USA each year. Despite the cu",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38914751/"
+        }
+      ]
+    },
+    {
+      "drug_name": "Disulfiram",
+      "mechanism_hypothesis": "Disulfiram may serve as an adjuvant therapy to enhance glioblastoma treatment efficacy.",
+      "rationale": "Current treatments for glioblastoma, like temozolomide, have limited survival rates, necessitating novel therapeutic approaches.",
+      "evidence_level": "phase-2",
+      "score": 0.35086,
+      "citations": [
+        {
+          "pmid": "40544306",
+          "title": "A novel approach to enhance glioblastoma multiforme treatment efficacy: non-coding RNA targeted therapy and adjuvant approaches.",
+          "year": 2025,
+          "snippet": "A novel approach to enhance glioblastoma multiforme treatment efficacy: non-coding RNA targeted therapy and adjuvant approaches.  Glioblastoma multiforme (GBM) is a lethal brain tumor. With the current gold standard chemotherapy treatment, ",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40544306/"
+        }
+      ]
+    },
+    {
+      "drug_name": "Stiripentol",
+      "mechanism_hypothesis": "Stiripentol may be repurposed to target glioblastoma due to its potential effects on tumor proliferation and resistance mechanisms.",
+      "rationale": "Current GBM treatments face significant challenges, necessitating the exploration of novel therapies.",
+      "evidence_level": "preclinical",
+      "score": 0.17336,
+      "citations": [
+        {
+          "pmid": "36195821",
+          "title": "Repurposing an Antiepileptic Drug for the Treatment of Glioblastoma.",
+          "year": 2022,
+          "snippet": "Repurposing an Antiepileptic Drug for the Treatment of Glioblastoma.  Glioblastoma multiforme (GBM) is a grade IV, highly proliferative, and malignant form of brain tumor with a 5-year survival rate at ~ 5%. Current treatment strategies for",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36195821/"
+        }
+      ]
+    },
+    {
+      "drug_name": "Trihexyphenidyl",
+      "mechanism_hypothesis": "Trihexyphenidyl alters the growth of mesenchymal glioblastoma by targeting muscarinic receptors.",
+      "rationale": "It suppresses proliferation and survival of GBM stem cells, particularly in the aggressive mesenchymal subtype.",
+      "evidence_level": "preclinical",
+      "score": 0.16336,
+      "citations": [
+        {
+          "pmid": "39386028",
+          "title": "Muscarinic receptor drug trihexyphenidyl can alter growth of mesenchymal glioblastoma <i>in vivo</i>.",
+          "year": 2024,
+          "snippet": "Muscarinic receptor drug trihexyphenidyl can alter growth of mesenchymal glioblastoma <i>in vivo</i>.  Glioblastoma (GBM) is the most commonly occurring and most aggressive primary brain tumor. Transcriptomics-based tumor subtype classifica",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39386028/"
+        }
+      ]
+    }
+  ],
+  "limitations": "Research hypotheses only, not medical advice; consult qualified clinicians. Evidence comes from abstracts, not full texts. Evidence tiers and context labels are LLM-extracted and may be wrong. Scores use heuristic weights from config.yaml and do not establish efficacy or safety."
+}

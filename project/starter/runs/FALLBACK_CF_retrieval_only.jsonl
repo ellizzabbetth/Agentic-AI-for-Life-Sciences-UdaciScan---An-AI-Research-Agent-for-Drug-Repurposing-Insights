@@ -1,0 +1,4 @@
+{"i": 1, "ts": "2026-12-11T15:09:24", "step": "retrieve", "k": 12, "docs": 12, "seconds": 1.452}
+{"i": 2, "ts": "2026-12-11T15:09:24", "step": "evaluate", "confidence": 0.6323, "tau": 0.659, "below_tau": true, "seconds": 0.0}
+{"i": 3, "ts": "2026-12-11T15:09:26", "step": "live_fetch", "n": 25, "added": 25, "attempt": 1, "seconds": 2.186}
+{"i": 4, "ts": "2026-12-11T15:09:27", "step": "requery", "docs": 12, "confidence_before": 0.6323, "confidence_after": 0.6538, "seconds": 0.517}

@@ -1,0 +1,24 @@
+{
+  "disease": "Parkinson's disease",
+  "date_run": "2026-12-11",
+  "method_summary": "Retrieved abstracts from a local PubMed vector store, fetched live PubMed records when retrieval confidence fell below tau, reranked, extracted candidates with an LLM under PMID and entity validation, then scored them deterministically (tier, model x outcome, mechanism, volume, confidence).",
+  "candidates": [
+    {
+      "drug_name": "Metformin",
+      "mechanism_hypothesis": "Repurposing diabetes medications like Metformin for Parkinson's disease treatment could provide a multifaceted approach.",
+      "rationale": "Using established medications may reduce development time and costs.",
+      "evidence_level": "phase-2",
+      "score": 0.84086,
+      "citations": [
+        {
+          "pmid": "40003982",
+          "title": "PubMed record 40003982",
+          "year": 2025,
+          "snippet": ". Repurposing existing diabetes medications that have well-established safety profiles for Parkinson's disease treatment could significantly reduce the time and cost associated with drug development and could offer a more comprehensive appr",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40003982/"
+        }
+      ]
+    }
+  ],
+  "limitations": "Research hypotheses only, not medical advice; consult qualified clinicians. Evidence comes from abstracts, not full texts. Evidence tiers and context labels are LLM-extracted and may be wrong. Scores use heuristic weights from config.yaml and do not establish efficacy or safety."
+}

@@ -1,0 +1,8 @@
+{"i": 1, "ts": "2026-12-11T10:53:07", "step": "retrieve", "k": 12, "docs": 12, "seconds": 1.071}
+{"i": 2, "ts": "2026-12-11T10:53:07", "step": "evaluate", "confidence": 0.676, "tau": 0.659, "below_tau": false, "seconds": 0.0}
+{"i": 3, "ts": "2026-12-11T10:53:08", "step": "rerank", "docs_in": 12, "docs_out": 12, "allowed_pmids": 12, "seconds": 1.223}
+{"i": 4, "ts": "2026-12-11T10:53:11", "step": "extract", "candidates": 1, "names": ["Metformin"], "seconds": 3.165}
+{"i": 5, "ts": "2026-12-11T10:53:11", "step": "score", "scored": 1, "selected": 1, "ranking": [{"drug": "Metformin", "score": 0.84086}]}
+{"i": 6, "ts": "2026-12-11T10:53:13", "step": "build_brief", "candidates": 1, "dropped": []}
+{"i": 7, "ts": "2026-12-11T10:53:13", "step": "citation_guardrail", "verified": 1, "rejected": 0, "rejected_pmids": []}
+{"i": 8, "ts": "2026-12-11T10:53:13", "step": "save", "json": "outputs/brief_Parkinson_s_disease.json", "markdown": "outputs/brief_Parkinson_s_disease.md"}
